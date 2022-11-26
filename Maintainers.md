@@ -16,7 +16,7 @@ Maintainers are your friend forever 😄. They are vastly different from moderat
 </th>
 
 <th align="center">
-<a href="https://github.com/M-A-D-A-R-A"><img src="https://avatars.githubusercontent.com/u/65886348?s=400&u=003df6fcebcf160cce657dc62209916ae617259a&v=4" width="100px;"><br><sub>Nishant Androriya
+<a href="https://github.com/M-A-D-A-R-A"><img src="https://avatars.githubusercontent.com/u/56160262?v=4" width="100px;"><br><sub>Nishant Androriya
 </sub></a><br>
 </th>
 </tr>
