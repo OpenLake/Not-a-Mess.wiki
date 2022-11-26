@@ -10,5 +10,11 @@ Maintainers are your friend forever 😄. They are vastly different from moderat
 </sub></a><br>
 </th>
 </tr>
+<tr>
+<th align="center">
+<a href="https://github.com/Ananyaiitbhilai"><img src="https://avatars.githubusercontent.com/u/57873504?v=4" width="100px;"><br><sub>Apoorv Garg
+</sub></a><br>
+</th>
+</tr>
 </thead>
 </table>
