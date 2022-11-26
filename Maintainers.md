@@ -14,6 +14,11 @@ Maintainers are your friend forever 😄. They are vastly different from moderat
 <a href="https://github.com/Apoorvgarg-creator"><img src="https://avatars.githubusercontent.com/u/57873504?v=4" width="100px;"><br><sub>Apoorv Garg
 </sub></a><br>
 </th>
+
+<th align="center">
+<a href="https://github.com/M-A-D-A-R-A"><img src="https://avatars.githubusercontent.com/u/65886348?s=400&u=003df6fcebcf160cce657dc62209916ae617259a&v=4" width="100px;"><br><sub>Nishant Androriya
+</sub></a><br>
+</th>
 </tr>
 </thead>
 </table>
